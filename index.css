@@ -1,0 +1,105 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+    background-image:                                                                            
+  
+}
+
+.main {
+
+    background-color: rgb(244, 244, 244);
+    height: 339px;
+    width: 363px;
+    margin: 0%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 15px; /* Rounded corners */
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2); /* Soft shadow for 3D effect */
+    padding: 20px;
+
+
+      background: #c9d1cf3e; /* Semi-transparent white */
+  backdrop-filter: blur(10px);          /* Blurs background behind the div */
+  -webkit-backdrop-filter: blur(10px);  /* Safari support */
+  box-shadow: 0 6px 12px rgba(130, 36, 36, 0.2); /* Soft shadow */
+  border: 1px solid rgba(195, 10, 10, 0.3); /* Light border for glass edge */
+
+
+    
+    
+
+
+
+}
+
+.sub{
+  
+
+    padding: 0px;
+}
+
+.profile {
+  height: 80px;
+  width: 80px;
+  background-color: rgb(0, 0, 0);
+  position: absolute;
+  top: 20%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-image: url('https://th.bing.com/th?q=Blum+Telegram&w=80&h=80&c=7&o=5&cb=thwsc4&pid=1.7&mkt=en-IN&cc=IN&setlang=en&adlt=moderate&t=1');
+  background-size: cover;         /* Makes the image fill the box */
+  background-position: center;    /* Centers the image */
+  background-repeat: no-repeat;   /* Prevents tiling */
+  border-radius:60%;             /* Optional: makes it circular */
+}
+
+.name {
+  padding-left: 60px;
+  padding-top: 25%;
+}
+.telegram-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border-radius: 50px;
+  background: linear-gradient(135deg, #007bff, #8e2de2);
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s ease;
+  width: 170px;
+  font-size: 16px;
+  ;
+}
+
+.telegram-button:hover {
+  transform: scale(1.05);
+}
+
+.telegram-icon {
+  width: 40px;
+  height: 40px;
+  background-image: url('https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg');
+  background-size: cover;
+  background-position: center;
+  border-radius: 50%;
+}
+.button-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 600px;
+ 
+}
+
+
+
+
